@@ -7,28 +7,54 @@ A simple Python tool that reads a photo's hidden details (EXIF metadata) using P
 - **Capture settings & dates:** `DateTimeOriginal`, lens, ISO, exposure time, aperture, focal length, flash, and all Exif sub-section tags
 - **GPS location:** latitude, longitude, altitude (if present), clickable Google Maps link, and all raw GPS tags
 
-## Setup
+## How to use
 
-Install the required library:
+1. **Install Pillow** (one-time setup):
+   ```powershell
+   python -m pip install -r requirements.txt
+   ```
+2. **Put a photo** in the `PixelWitness` folder (or try the included `sample_with_exif.jpg` demo photo).
+3. **Run the script:**
+   ```powershell
+   python pixel_witness.py
+   ```
+4. **Type the photo filename** when asked and press Enter (for example: `sample_with_exif.jpg`).
 
-```powershell
-python -m pip install -r requirements.txt
-```
-
-## Usage
-
-Run the script and type the name of a photo file when prompted:
-
-```powershell
-python pixel_witness.py
-```
-
-Or pass the photo filename directly:
+You can also pass the filename directly:
 
 ```powershell
 python pixel_witness.py sample_with_exif.jpg
 ```
 
-You can test it right away with the included demo image: `sample_with_exif.jpg` (contains fake camera, date, and GPS data).
+## Example output
 
-> **Note:** Apps like WhatsApp, Instagram, and screenshots often strip EXIF metadata from photos for privacy, so only original photos from a camera or phone usually include these details.
+Running `python pixel_witness.py sample_with_exif.jpg` gives:
+
+```text
+=== Basic Image Info ===
+File: sample_with_exif.jpg
+File Size: 8.3 KB
+Format: JPEG
+Dimensions: 800 x 600 pixels
+Color Mode: RGB
+
+=== Camera & File Metadata ===
+DateTime: 2026:12:31 01:08:00
+Make: PixelWitness Demo Cam
+Model: PW-100
+
+=== Capture Settings & Dates ===
+DateTimeOriginal: 2026:12:31 00:45:12
+
+=== GPS Location ===
+Latitude: 28.613900
+Longitude: 77.209000
+Google Maps: https://www.google.com/maps?q=28.613900,77.209000
+--- Raw GPS Tags ---
+GPSLatitudeRef: N
+GPSLatitude: 28, 36, 50.0400
+GPSLongitudeRef: E
+GPSLongitude: 77, 12, 32.4000
+```
+
+> **Note:** Apps like WhatsApp, Instagram, and screenshots often strip EXIF metadata from photos for privacy, so only original photos from a camera or phone usually include these details. `sample_with_exif.jpg` contains fake demo data only.
