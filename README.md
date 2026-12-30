@@ -33,9 +33,9 @@ Running `python pixel_witness.py sample_with_exif.jpg` gives:
 ```text
 === Basic Image Info ===
 File: sample_with_exif.jpg
-File Size: 8.3 KB
+File Size: 234.9 KB
 Format: JPEG
-Dimensions: 800 x 600 pixels
+Dimensions: 1200 x 1600 pixels
 Color Mode: RGB
 
 === Camera & File Metadata ===
