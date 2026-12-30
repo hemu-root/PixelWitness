@@ -1,0 +1,16 @@
+# Ignore personal photos
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
+*.tiff
+*.gif
+*.bmp
+
+# Keep the fake demo photo
+!sample_with_exif.jpg
+
+# Python temporary files
+__pycache__/
+*.pyc
