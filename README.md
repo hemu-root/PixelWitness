@@ -9,16 +9,21 @@ A simple Python tool that reads a photo's hidden details (EXIF metadata) using P
 
 ## How to use
 
-1. **Install Pillow** (one-time setup):
+1. **Download the project** — click the green **Code** button on GitHub and choose **Download ZIP** (then unzip it), or run:
+   ```powershell
+   git clone https://github.com/hemu-root/PixelWitness.git
+   cd PixelWitness
+   ```
+2. **Install Pillow** (one-time setup):
    ```powershell
    python -m pip install -r requirements.txt
    ```
-2. **Put a photo** in the `PixelWitness` folder (or try the included `sample_with_exif.jpg` demo photo).
-3. **Run the script:**
+3. **Put a photo** in the `PixelWitness` folder (or try the included `sample_with_exif.jpg` demo photo).
+4. **Run the script:**
    ```powershell
    python pixel_witness.py
    ```
-4. **Type the photo filename** when asked and press Enter (for example: `sample_with_exif.jpg`).
+5. **Type the photo filename** when asked and press Enter (for example: `sample_with_exif.jpg`).
 
 You can also pass the filename directly:
 
